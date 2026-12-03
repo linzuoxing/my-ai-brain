@@ -1,0 +1,25 @@
+{
+  "_comment": "个人 AI 外接大脑配置文件模板。建议直接运行 python3 setup.py 按向导生成本机 工具/config.json；也可手动复制本文件为 工具/config.json 并修改。",
+  "_presets_hint": {
+    "tier0_pure_local_no_ollama": { "ollama_url": "", "embed_model": "" },
+    "tier1_local_light_8_16gb":   { "ollama_url": "http://127.0.0.1:11434", "embed_model": "qwen3-embedding:0.6b" },
+    "tier1_alt_bge_m3":           { "ollama_url": "http://127.0.0.1:11434", "embed_model": "bge-m3" },
+    "tier2_local_high_24gb":      { "ollama_url": "http://127.0.0.1:11434", "embed_model": "qwen3-embedding:4b" },
+    "tier3_remote_second_pc":     { "ollama_url": "http://100.x.y.z:11434", "embed_model": "qwen3-embedding:4b" }
+  },
+  "library_root": "",
+  "ollama_url": "",
+  "embed_model": "qwen3-embedding:0.6b",
+  "embed_dimensions": "auto",
+  "probe_timeout_sec": 0.45,
+  "embed_timeout_sec": 2.5,
+  "build_embed_timeout_sec": 30.0,
+  "circuit_cooldown_sec": 90,
+  "vec_min_score": 0.48,
+  "logical_day_cut_hour": 5,
+  "boot_recent_hours": 72,
+  "readonly_lock": true,
+  "orca_sync_enabled": false,
+  "orca_bots_dir": "~/.orca/bots",
+  "orca_bin": ""
+}

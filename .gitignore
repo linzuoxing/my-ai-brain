@@ -1,0 +1,41 @@
+# 可再生的派生产物（由 build-index.py 自动生成）
+_snapshots/
+_fts.db
+_fts.db-*
+_vec.db
+_vec.db-*
+_index.jsonl
+_index.txt
+_boot.md
+_tags.txt
+.vec_*
+.*.lock
+*.lock
+.tmp_*
+
+# 本机私有配置文件（由 setup.py 根据你的电脑环境生成，不提交免得泄露本机路径或 IP）
+工具/config.json
+
+# 原始对话导出、未审核白天便签、待修复坏档、大附件与临时数据库
+原始/*
+!原始/.gitkeep
+暂存/*.md
+暂存/_已吸收/
+_待修复/
+附件/*
+!附件/.gitkeep
+*.db
+*.sqlite
+*.sqlite3
+
+# 运行期缓存与内部凭证
+_state/current_batch.json
+_state/build_ok.json
+_state/archive_last_run.json
+_state/records_done.json
+_state/steward_last_run.json
+_soul_backups/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
