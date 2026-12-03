@@ -256,7 +256,7 @@ def _install_demo_files(target: Path) -> List[str]:
 def main() -> int:
     env = _detect_env()
 
-    parser = argparse.ArgumentParser(description="my-ai-brain（我的 AI 外接大脑）跨平台一键初始化脚本")
+    parser = argparse.ArgumentParser(description="my-ai-brain（个人 AI 记忆与多 Agent 协作系统）跨平台一键初始化脚本")
     parser.add_argument("--detect", action="store_true", help="仅输出本机环境检测 JSON（供 AI 自动判断），不修改任何文件")
     parser.add_argument("--non-interactive", action="store_true", help="非交互模式（按命令行参数直接生成配置，适合 AI 自动调用）")
     parser.add_argument("--target", default=str(REPO_ROOT), help="记忆库安装目录（默认当前仓库目录）")
@@ -278,7 +278,7 @@ def main() -> int:
         return 0
 
     print("=" * 60)
-    print("  my-ai-brain（我的 AI 外接大脑）初始化向导")
+    print("  my-ai-brain（个人 AI 记忆与多 Agent 协作系统）初始化向导")
     print("=" * 60)
     print(f"检测到环境：{env['os_name']} | Python {env['python_version']} | "
           f"jieba={'已装' if env['has_jieba'] else '未装(可选)'} | "
@@ -464,7 +464,7 @@ def main() -> int:
         print("\n💡 可选加速：运行 `pip install jieba` 可让中文检索更准（不装也能正常运行）。")
 
     print("\n--- 把下面 3 行加到你常用 AI 工具的系统指令 / 项目规则里就能立刻用 ---")
-    print(f"1. 开聊先读我的外接大脑桌面：`{target / '_boot.md'}`（完整协作规矩见 `{target / '规则' / '对话.md'}`）。")
+    print(f"1. 开聊先读我的共享记忆库桌面：`{target / '_boot.md'}`（完整协作规矩见 `{target / '规则' / '对话.md'}`）。")
     print(f"2. 涉及我的偏好、规矩或以前聊过的事，动手前先查：`{env['py_cmd']} \"{target / '工具' / 'search.py'}\" \"关键词\"`。")
     print(f"3. 我拍板、纠偏、改主意时，随手贴便签：`{env['py_cmd']} \"{target / '工具' / 'note.py'}\" \"我的原话\" --bot AI助手 --dedupe`。")
 
